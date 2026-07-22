@@ -48,3 +48,4 @@ This makes interface metadata easy to inspect from downstream tooling without ha
 ## Notes
 
 This project was created in an environment without a Rust toolchain installed, so I was not able to compile it here. The code and structure are designed to be immediately usable once `rustc` and `cargo` are available locally.
+# interface-forge
