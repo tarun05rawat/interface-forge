@@ -1,0 +1,30 @@
+{
+  "controllers": [
+    { "name": "body_control", "id": 101 },
+    { "name": "power_management", "id": 102 },
+    { "name": "drive_unit", "id": 103 }
+  ],
+  "signals": [
+    {
+      "name": "low_voltage_state",
+      "controller": "power_management",
+      "topic_id": 5001,
+      "data_type": "u8",
+      "description": "Current state of low-voltage power management"
+    },
+    {
+      "name": "traction_control_mode",
+      "controller": "drive_unit",
+      "topic_id": 5002,
+      "data_type": "u8",
+      "description": "Current traction control operating mode"
+    },
+    {
+      "name": "door_lock_status",
+      "controller": "body_control",
+      "topic_id": 5003,
+      "data_type": "bool",
+      "description": "Vehicle-wide aggregate door lock state"
+    }
+  ]
+}
